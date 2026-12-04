@@ -1,0 +1,62 @@
+{
+ "sku": "CAIN-A75-034",
+ "product": "Regulated Workflow Evidence Review",
+ "status": "DELIVERABLE",
+ "evidence_class": "PROPOSED",
+ "parent_bundle": "agentic-75-products-2026-11-12",
+ "parent_bundle_seal": null,
+ "parent_bundle_note": "The Agentic-75 bundle predates the current OMEGA seal scheme and is not in the public seal index; the evidence here is the signed sample, not a sealed corpus bundle.",
+ "sample_verifier": {
+  "exit": 0,
+  "out": "VERDICT: VERIFIED (CAIN-A75-034, 1 record(s), verdicts ['COMPLIANT'])\n",
+  "argv": [
+   "verify_offline.py",
+   "run.json",
+   "--pinned-key",
+   "<public_key.txt>"
+  ]
+ },
+ "files": [
+  {
+   "file": "sample/findings.json",
+   "sha256": "9c50ff1fa9d44f761f8d3a8f61f09fa17f2ea9e264513839c221b2833cd37de5",
+   "bytes": 12378
+  },
+  {
+   "file": "sample/manifest.json",
+   "sha256": "d7a25d0873653b1ac8b2146fd7e87be6a7e91e15413b3ef0f7533b9493addf4d",
+   "bytes": 759
+  },
+  {
+   "file": "sample/report.md",
+   "sha256": "46269296af3ccd60bcd5ea83142c76a01798e9a674d048434a3bdfd23ed5e671",
+   "bytes": 2044
+  },
+  {
+   "file": "sample/signed-sample/manifest.json",
+   "sha256": "36079e49d9665bf0e649eded592ee1eea0ae99f356b4a5c78a9ff3f3555f7d14",
+   "bytes": 551
+  },
+  {
+   "file": "sample/signed-sample/public_key.txt",
+   "sha256": "0e73a3e09cb53c5977aa023b859368145eba45dbbb117acaf551d594e793fe7b",
+   "bytes": 45
+  },
+  {
+   "file": "sample/signed-sample/report.md",
+   "sha256": "86fed30f0584e7277bf7bd17839f3513b4945d021e534938ed9bf1e5869adb96",
+   "bytes": 920
+  },
+  {
+   "file": "sample/signed-sample/run.json",
+   "sha256": "be83637ec7b2799ba38ab2e3814ef15248ce8671af301be32cd4b8542cce7fde",
+   "bytes": 8147
+  },
+  {
+   "file": "sample/signed-sample/verify_offline.py",
+   "sha256": "6541d73148fabcf4a5b6b89d58391969e4be1faca4b5c5ea252599eecef41891",
+   "bytes": 10497
+  }
+ ],
+ "verify_command": "cd sample/signed-sample && python3 -I verify_offline.py run.json --pinned-key $(cat public_key.txt)"
+}
